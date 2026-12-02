@@ -3,7 +3,7 @@ public class test {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		if (Calculator.add(3, 2) != 4) {
+		if (Calculator.add(3, 2) != 5) {
             throw new RuntimeException("Test Failed");
         }
 
